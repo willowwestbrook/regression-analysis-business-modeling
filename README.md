@@ -1,17 +1,56 @@
 # Regression Analysis and Business Modeling
 
-Regression modeling project applying simple and multiple regression techniques to real business data, with interpretation of model outputs, assumption diagnostics, and written business-focused analysis.
+Graduate Data Models and Decision Analysis coursework focused on regression modeling — applying simple and multiple linear regression to real business data, interpreting model outputs, and communicating findings in written business analysis.
+
+---
 
 ## Skills Demonstrated
-- Simple and multiple linear regression
-- Regression assumption testing and diagnostics
-- Model output interpretation (R², p-values, coefficients)
-- Business application of statistical models
-- Analytical writing and results communication
+
+- **Linear Regression Modeling** — Building simple and multiple regression models in Excel for business forecasting
+- **Model Diagnostics** — Evaluating R², p-values, coefficients, and regression assumptions
+- **Business Interpretation** — Translating statistical outputs into actionable business insights
+- **Analytical Writing** — Communicating regression findings clearly in a professional written format
+
+---
+
+## Repository Contents
+
+| File | Description |
+|------|-------------|
+| `models/final_regression_analysis.xlsx` | Final exam regression model and analysis |
+| `models/regression_exercises.xlsx` | Regression exercises workbook |
+| `models/regression_analysis.xlsx` | Regression analysis workbook |
+| `reports/quiz2_regression_model_analysis.docx` | Quiz 2 written regression analysis and business interpretation |
+
+---
+
+## Repository Structure
+
+```text
+regression-analysis-business-modeling/
+├── README.md
+├── models/
+│   ├── final_regression_analysis.xlsx
+│   ├── regression_exercises.xlsx
+│   └── regression_analysis.xlsx
+└── reports/
+    └── quiz2_regression_model_analysis.docx
+```
+
+---
 
 ## Tools & Technologies
-- Excel (regression analysis tools), Word
 
-## Contents
-- Regression analysis Excel workbooks with model outputs and charts
-- `Quiz 2 docx` — written regression analysis and business interpretation
+`Microsoft Excel` `Regression Analysis` `Statistical Modeling` `Business Forecasting` `Microsoft Word`
+
+---
+
+## About This Repository
+
+This repository is part of a broader data and analytics portfolio. The work here reflects applied skills in statistical modeling and business analysis directly relevant to roles in:
+
+- Data Analysis
+- Business Analysis
+- Business Intelligence Engineering
+- Operations Analytics
+- Data Science
